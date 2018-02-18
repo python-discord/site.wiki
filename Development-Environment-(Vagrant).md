@@ -4,10 +4,6 @@ This uses vagrant and virtualbox, but it is entirely optional. You can install a
 
 > Note that it's entirely optional to use Vagrant, you can decide for yourself whether you want to run everything on your local machine instead of in a virtual machine. The benefit is that you can spin up your development environment anywhere.
 
-# Starting point
-
-Go the root of this project
-
 ## Prerequisites
 
 Install the prerequisites:
@@ -30,7 +26,7 @@ you will typically find the hosts file here: `C:\Windows\System32\drivers\etc\ho
 
 ### Booting the VM
 
-Once installed, open your favorite terminal and type
+Once installed, open your favorite terminal, go to the root of the site project, and type:
 
 ```bash
 vagrant up   # Wait for the vm to boot
