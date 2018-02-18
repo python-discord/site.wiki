@@ -9,5 +9,5 @@ python3.6 app.py
 ### Things to read
 
 - Development Environment
+  - [Development Environment](no link yet)
   - [Development Environment with Vagrant](Development-Environment-(Vagrant))
-  - [Development Environment on your own computer](no link yet)
