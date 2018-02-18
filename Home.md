@@ -10,4 +10,4 @@ python3.6 app.py
 
 - Development Environment
   - [Development Environment with Vagrant](Development-Environment-(Vagrant))
-  - [Development Environment locally](no link yet)
+  - [Development Environment on your own computer](no link yet)
