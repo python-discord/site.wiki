@@ -8,7 +8,7 @@ This uses vagrant and virtualbox, but it is entirely optional. You can install a
 
 Go the root of this project
 
-## Booting the VM
+## Prerequisites
 
 Install the prerequisites:
 
