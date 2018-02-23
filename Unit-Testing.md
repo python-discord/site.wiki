@@ -90,7 +90,7 @@ If a particular line of code just won't be covered by unit tests because of pyth
 def func(x):
   return x+1  # pragma: no cover
 ```
-Now the `return` line is now excluded and will not count against the overall coverage percentage.
+This excludes the `return` line and will not count against the overall coverage percentage.
 
 ## Excluding files
 
