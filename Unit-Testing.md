@@ -99,7 +99,7 @@ This excludes the `return` line and will not count against the overall coverage 
 If you feel particularly lazy about not wanting to test your code, you can exclude an entire file.
 
 1. Open the file called `.coveragerc`
-2. append `pysite/mycode.py` to `omit = ` with a comma seperation
+2. append `pysite/mycode.py` to `omit = ` with a comma separation
 
 example
 
