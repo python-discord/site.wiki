@@ -1,5 +1,3 @@
-# Unit Testing
-
 Unit tests simply execute code and makes sure it runs, it's a good way to verify that code changes still has the correct outcome.
 
 ## Prerequisites
