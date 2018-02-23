@@ -82,5 +82,5 @@ python3.6 app_test.py --cov .
 ```
 # Run lint!
 ```
-snekchek
+flake8
 ```
