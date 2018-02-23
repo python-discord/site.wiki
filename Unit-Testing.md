@@ -1,4 +1,6 @@
-Unit tests simply execute code and makes sure it runs, it's a good way to verify that code changes still has the correct outcome.
+Unit-testing executes the project code and makes sure it runs. 
+
+It's a good way to verify that code changes still give the expected outcome.
 
 ## Prerequisites
 
@@ -105,3 +107,11 @@ example
 [run]
 omit = /usr/*, gunicorn_config.py, deploy.py, app_test.py, app.py
 ```
+
+## Gotcha's
+
+To make it easy to write unit testing, it's a good idea to have many functions in your code.
+
+A monolith function with a lot of if/else statements can get tricky to test.
+
+Testing code should be as easy as possible!
