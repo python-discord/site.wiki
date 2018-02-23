@@ -13,7 +13,7 @@ Install the prerequisites:
 
 ### Hosts file
 
-Next put these values in your hosts file
+Put these values in your hosts file
 
 ```bash
 10.1.0.2    pysite.local
@@ -26,7 +26,7 @@ you will typically find the hosts file here: `C:\Windows\System32\drivers\etc\ho
 
 ### Booting the VM
 
-Once installed, open your favorite terminal, go to the root of the site project, and type:
+Once installed, open your favorite terminal, go to the root of the site project and do:
 
 ```bash
 vagrant up   # Wait for the vm to boot
@@ -56,8 +56,12 @@ The vagrantfile includes the necessary dummy environment variables to run the fl
 
 ### Rethinkdb
 
-The Vagrantfile includes installation of Rethinkdb, the code in the flask app takes care of adding the neccesary databases and tables.
+The Vagrantfile includes installation of Rethinkdb. 
+
+The code in the flask app takes care of adding the neccesary databases and tables.
 
 ### Changing code
 
-Any code you change outside the virtual machine is sync'd with the /vagrant folder inside the VM, so there is no need to copy files in manually.
+Any code you change outside the virtual machine is shared to the `/vagrant` folder inside the VM. 
+
+There is no need to copy files in manually.
