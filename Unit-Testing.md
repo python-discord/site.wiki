@@ -9,7 +9,7 @@ To run unit tests, make sure to install the required libraries defined in `requi
 >pytest requires admin/root privileges to install
 
 ```bash
-pip -r requirements-ci.txt
+pip install -r requirements-ci.txt
 # or
 python3.6 -m install -r requirements-ci.txt
 ```
