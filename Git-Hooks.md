@@ -37,4 +37,10 @@ echo "flake8'ing"
 flake8
 ```
 
+The `echo` is of course entirely optional!
 
+# Extra credit
+
+if you feel bold, you can set up the unit testing to run as a pre-push hook!
+
+See the unit testing documentation on how to run tests, good luck!
