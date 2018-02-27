@@ -39,7 +39,6 @@ echo "-- Linting code with flake8 --"
 flake8
 ```
 
-The `echo` is of course entirely optional!
 
 # Extra credit
 
