@@ -108,7 +108,7 @@ example
 omit = /usr/*, gunicorn_config.py, deploy.py, app_test.py, app.py
 ```
 
-## Gotcha's
+## Gotchas
 
 To make it easy to write unit testing, it's a good idea to have many functions in your code.
 
