@@ -2,7 +2,7 @@ This page describes how to use docker and docker-compose to run the site and dat
 
 This documentation only follows debian based distributions.
 
-# Install Docker
+### Install Docker
 
 ```bash
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
@@ -12,9 +12,12 @@ apt-get install -y docker-ce
 
 docker --version
     Docker version 18.03.0-ce, build 0520e24
+
+pipenv run build
+docker run pythondiscord/site
 ```
 
-# Install Docker-compose
+### Install Docker-compose
 
 ```bash
 curl -L https://github.com/docker/compose/releases/download/1.20.0-rc1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
@@ -24,7 +27,7 @@ docker-compose --version
     docker-compose version 1.20.0-rc1, build 86428af
 ```
 
-# Run the containers
+### Run the containers
 
 ```
 docker-compose up
