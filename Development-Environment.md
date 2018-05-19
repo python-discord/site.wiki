@@ -66,8 +66,7 @@ If your IDE supports setting environment variables, look up the appropriate guid
 
 # Install prerequisites!
 ```
-python3.6 -m pip install -r requirements.txt
-python3.6 -m pip install -r requirements-ci.txt
+pipenv sync --dev
 ```
 
 # Run the app!
