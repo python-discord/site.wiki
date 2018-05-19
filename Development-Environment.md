@@ -1,8 +1,8 @@
 # How to set up the development environment:
 
 ## Prerequisites
-- [Python 3.6+](https://www.python.org)
-- [Pip 9.0+](https://bootstrap.pypa.io/get-pip.py)
+- [Python 3.6.5+](https://www.python.org)
+- [Pip 10.0+](https://bootstrap.pypa.io/get-pip.py)
 - [rethinkdb 2.3.6+](https://rethinkdb.com/docs/install/)
 
 ### Hosts file
@@ -35,7 +35,9 @@ Look around [RethinkDB's website](https://rethinkdb.com/docs/install/) for furth
 You can confirm the database is running by visiting `http://127.0.0.1:28010` to view the RethinkDB management interface.
 
 ### Environment variables
+
 Run these commands to set environment variables on most Unix-like OSs:
+
 ```bash
 export LOG_LEVEL=DEBUG
 export SERVER_NAME="pysite.local"
@@ -64,22 +66,23 @@ setx BOT_API_KEY "abcdefghijklmnopqrstuvwxyz"
 
 If your IDE supports setting environment variables, look up the appropriate guide. 
 
-# Install prerequisites!
+### Install prerequisites!
 ```
 pipenv sync --dev
 ```
 
-# Run the app!
+### Run the app!
 
 ```
 python3.6 app.py
+pipenv run start
 ```
 
-# Run unit tests!
+### Run unit tests!
 ```
-python3.6 app_test.py --cov .
+pipenv run test
 ```
-# Run lint!
+### Run lint!
 ```
-flake8
+pipenv run lint
 ```
