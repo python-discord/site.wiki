@@ -11,7 +11,7 @@ apt-get update
 apt-get install -y docker-ce
 
 docker --version
-    Docker version 17.12.1-ce, build 7390fc6
+    Docker version 18.03.0-ce, build 0520e24
 ```
 
 # Install Docker-compose
