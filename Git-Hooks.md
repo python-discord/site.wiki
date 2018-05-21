@@ -47,14 +47,14 @@ flake8
 
 # Locking dependencies before a commit speeds things up in the build process.
 
-echo "Searching for pipenv and Pipfile"
+echo "Searching for pipenv"
 
-if [ -f Pipfile ] && hash pipenv 2>/dev/null; then
+if hash pipenv 2>/dev/null; then
     echo "Detected pipenv... locking dependencies, CTRL+C to skip dependency locking."
     pipenv lock 2> /dev/null
     git add Pipfile.lock 2&> /dev/null # Add the new changes
 else
-    echo "Could not find pipenv and/or Pipfile. Not locking deps."
+    echo "Could not find pipenv. Not locking deps."
 fi
 
 
