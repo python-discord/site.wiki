@@ -4,14 +4,8 @@ It's a good way to verify that code changes still give the expected outcome.
 
 ## Prerequisites
 
-To run unit tests, make sure to install the required libraries defined in `requirements-ci.txt`.
-
->pytest requires admin/root privileges to install
-
 ```bash
-pip install -r requirements-ci.txt
-# or
-python3.6 -m install -r requirements-ci.txt
+pipenv sync --dev
 ```
 ## Run the tests
 
@@ -20,7 +14,7 @@ The tests are defined in the root of the project and is called `app_test.py`
 to run all the tests simply execute pytest like so:
 
 ```
-pytest app_test.py --cov .
+pipenv run test
 ```
 
 and you should see the following output:
@@ -79,7 +73,7 @@ A html report can be generated that highlights all the code that has not been to
 This helps identify what code that needs testing!
 
 ```
-pytest app_test.py --cov . --cov-report=html
+pytest tests --cov . --cov-report=html
 ```
 
 Now open the `htmlcov/index.html` file with your browser, and you're presented with a simple navigation interface to each file run by tests.
