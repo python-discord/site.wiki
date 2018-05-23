@@ -43,7 +43,7 @@ Run these commands to set environment variables on most Unix-like OSs:
 
 ```bash
 export LOG_LEVEL=DEBUG
-export SERVER_NAME="pysite.local"
+export SERVER_NAME="pythondiscord.local"
 export WEBPAGE_PORT="80"
 export WEBPAGE_SECRET_KEY="123456789abcdefghijklmn"
 export RETHINKDB_HOST="127.0.0.1"
@@ -57,7 +57,7 @@ on Windows:
 
 ```cmd
 setx LOG_LEVEL DEBUG
-setx SERVER_NAME "pysite.local"
+setx SERVER_NAME "pythondiscord.local"
 setx WEBPAGE_PORT "80"
 setx WEBPAGE_SECRET_KEY "123456789abcdefghijklmn"
 setx RETHINKDB_HOST "127.0.0.1"
